@@ -29,3 +29,9 @@ python -m http.server 8000
 ```
 
 Then visit http://localhost:8000.
+
+## Home screen shortcut
+
+`manifest.webmanifest` and the icons in `public/images/branding/` let visitors add the site to
+their phone's home screen. New pages need the same icon, manifest and theme-color tags in `<head>`.
+There is no button on the site: visitors use their browser's "Add to Home Screen" option.
