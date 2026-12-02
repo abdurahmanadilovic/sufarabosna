@@ -8,7 +8,7 @@ function toggleCollapsible(button) {
 
 // Switch the language of the introduction text on the home page
 function toggleLanguage(lang) {
-    const languages = ['bosnian', 'english', 'russian', 'italian', 'german', 'arabic', 'swedish', 'turkish', 'indonesian', 'chinese', 'japanese', 'urdu'];
+    const languages = ['bosnian', 'english', 'russian', 'italian', 'german', 'arabic', 'swedish', 'turkish', 'indonesian', 'chinese', 'japanese', 'urdu', 'spanish', 'persian'];
     languages.forEach((l) => {
         const content = document.getElementById(`${l}Content`);
         const button = document.getElementById(`${l}Btn`);

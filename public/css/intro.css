@@ -214,3 +214,10 @@
 .intro-body-arabic .intro-recommend {
     text-align: right;
 }
+
+/* Desktop: the text box is as wide as the language selection above it */
+@media (min-width: 992px) {
+    .intro-card {
+        max-width: 100%;
+    }
+}
